@@ -34,7 +34,13 @@ const candidates: { text: string; note: string }[] = [
   },
 ];
 
-const chosen = candidates[0].text;
+// Pass 2, after re-reading the brief: criteria 1 and 3 want the lateness itself
+// named with one concrete detail, so "three buses" now ties the whys to the
+// missed commute and measures the escalation to the Big Bang.
+const revised =
+  "Sorry I'm late, a kid at the bus stop kept asking 'why' and it took three buses to get him to the Big Bang.";
+
+const chosen = revised;
 
 function checkEntry(text: string): void {
   const len = [...text].length;
